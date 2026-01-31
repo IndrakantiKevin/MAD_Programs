@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TableLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:stretchColumns="1">
+
+
+
+
+        <TableRow>
+            <TextView
+                android:text="User Name"
+                android:padding="8dp" />
+            <EditText
+                android:id="@+id/etName"
+                android:hint="Enter name" />
+        </TableRow>
+
+        <TableRow>
+            <TextView
+                android:text="Password"
+                android:padding="8dp" />
+            <EditText
+                android:id="@+id/etPassword"
+                android:inputType="textPassword"
+                android:hint="Enter password" />
+        </TableRow>
+
+        <TableRow>
+            <TextView
+                android:text="Address"
+                android:padding="8dp" />
+            <EditText
+                android:id="@+id/etAddress"
+                android:hint="Enter address" />
+        </TableRow>
+
+        <TableRow>
+            <TextView
+                android:text="Gender"
+                android:padding="8dp" />
+            <RadioGroup
+                android:id="@+id/rgGender"
+                android:orientation="horizontal">
+                <RadioButton
+                    android:id="@+id/rbMale"
+                    android:text="Male" />
+                <RadioButton
+                    android:id="@+id/rbFemale"
+                    android:text="Female" />
+            </RadioGroup>
+        </TableRow>
+
+        <TableRow>
+            <TextView
+                android:text="Age"
+                android:padding="8dp" />
+            <EditText
+                android:id="@+id/etAge"
+                android:inputType="number"
+                android:hint="Age" />
+        </TableRow>
+
+        <TableRow>
+            <TextView
+                android:text="DOB"
+                android:padding="8dp" />
+            <EditText
+                android:id="@+id/etDob"
+                android:focusable="false"
+                android:hint="Select date" />
+        </TableRow>
+
+        <TableRow>
+            <TextView
+                android:text="State"
+                android:padding="8dp" />
+            <Spinner
+                android:id="@+id/spinnerState" />
+        </TableRow>
+
+        <TableRow>
+
+            <Button
+                android:id="@+id/btnSubmit"
+                android:layout_marginTop="12dp"
+                android:layout_span="2"
+                android:text="Submit" />
+        </TableRow>
+
+        <TableRow>
+            <TextView
+                android:id="@+id/tvResult"
+                android:layout_span="2"
+                android:textSize="16sp"
+                android:paddingTop="12dp" />
+        </TableRow>
+
+    </TableLayout>
+
+</ScrollView>
